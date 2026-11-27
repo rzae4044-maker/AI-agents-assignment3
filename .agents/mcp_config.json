@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "gmail-calendar": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "C:\\Users\\yasse\\AI-Course\\L06",
+        "gmail-calendar"
+      ],
+      "env": {
+        "GOOGLE_PRIVATE_DIR": "C:\\my-private"
+      }
+    }
+  }
+}
