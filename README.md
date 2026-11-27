@@ -168,3 +168,7 @@ Delete the "Study group" event.
 ```text
 Create reflection.md with four empty sections: "What did we ask the agent?", "How did we check that the result is correct?", "Which tool did we leave out, and why?", "L05 vs L06: what changed?". Also add to README.md the list of prompts we used today. Then commit.
 ```
+
+<img width="870" height="544" alt="image" src="https://github.com/user-attachments/assets/7ee256fd-f0fb-4d86-a9c5-bf6d8aebd008" />
+<img width="874" height="522" alt="image" src="https://github.com/user-attachments/assets/bc86ff63-6c11-485c-87d8-074046dfcb4e" />
+![Uploading image.png…]()
