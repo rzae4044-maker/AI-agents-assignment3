@@ -5,6 +5,9 @@ credentials.json
 .env
 .env.*
 
+# Local MCP client configuration (contains machine-specific paths)
+.agents/mcp_config.json
+
 # Python & uv artifacts
 __pycache__/
 *.py[cod]
